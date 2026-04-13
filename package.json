@@ -1,0 +1,28 @@
+{
+  "name": "kubernetes_demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "deploy": "sh deploy.sh",
+    "l": "sh test_loadbalancing.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fideleChester/kubernetes_demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fideleChester/kubernetes_demo/issues"
+  },
+  "homepage": "https://github.com/fideleChester/kubernetes_demo#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
